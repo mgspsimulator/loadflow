@@ -1,0 +1,23 @@
+{
+ "name": "MGS Sim – Microgrid & Power System Simulator",
+ "short_name": "MGS Sim",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#d5dbe0",
+ "theme_color": "#111111",
+ "description": "Single-line diagram, load flow, short circuit and 24-hour hybrid microgrid dispatch in the browser.",
+ "icons": [
+  {
+   "src": "mgsp-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "mgsp-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
